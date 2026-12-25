@@ -1,6 +1,6 @@
 ---
 slug: blog
-order:
+order: 7
 ---
 
 # Blog

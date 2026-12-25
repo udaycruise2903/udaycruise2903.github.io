@@ -1,6 +1,6 @@
 ---
 slug: linux
-order:
+order: 2
 ---
 
 # Linux

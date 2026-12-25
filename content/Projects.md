@@ -1,6 +1,6 @@
 ---
 slug: projects
-order:
+order: 4
 ---
 
 # Projects

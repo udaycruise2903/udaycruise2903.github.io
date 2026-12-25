@@ -1,6 +1,6 @@
 ---
 slug: workshop
-order: 
+order: 5
 ---
 
 # Workshop

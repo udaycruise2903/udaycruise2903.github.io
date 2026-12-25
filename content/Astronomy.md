@@ -1,6 +1,6 @@
 ---
 slug: astronomy
-order:
+order: 8
 ---
 
 # :telescope: Astronomy

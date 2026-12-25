@@ -1,6 +1,6 @@
 ---
 slug: meetup
-order:
+order: 6
 ---
 
 # Meetup
